@@ -1,0 +1,604 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-20T00:00:00Z",
+  "title": "Design System: Perch",
+  "extensions": {
+    "colorMeta": {
+      "notch": {
+        "role": "primary",
+        "displayName": "Notch Black",
+        "canonical": "#000000",
+        "oklch": "oklch(0.0% 0.000 0)",
+        "tonalRamp": [
+          "oklch(15% 0.000 0)",
+          "oklch(27% 0.000 0)",
+          "oklch(38% 0.000 0)",
+          "oklch(50% 0.000 0)",
+          "oklch(61% 0.000 0)",
+          "oklch(73% 0.000 0)",
+          "oklch(84% 0.000 0)",
+          "oklch(95% 0.000 0)"
+        ]
+      },
+      "on-notch": {
+        "role": "primary",
+        "displayName": "On-Notch White",
+        "canonical": "#f5f5f7",
+        "oklch": "oklch(97.1% 0.003 286)",
+        "tonalRamp": [
+          "oklch(15% 0.003 286)",
+          "oklch(27% 0.003 286)",
+          "oklch(38% 0.003 286)",
+          "oklch(50% 0.003 286)",
+          "oklch(61% 0.003 286)",
+          "oklch(73% 0.003 286)",
+          "oklch(84% 0.003 286)",
+          "oklch(95% 0.003 286)"
+        ]
+      },
+      "on-notch-2": {
+        "role": "primary",
+        "displayName": "On-Notch Grey",
+        "canonical": "#a1a1a8",
+        "oklch": "oklch(71.1% 0.010 286)",
+        "tonalRamp": [
+          "oklch(15% 0.010 286)",
+          "oklch(27% 0.010 286)",
+          "oklch(38% 0.010 286)",
+          "oklch(50% 0.010 286)",
+          "oklch(61% 0.010 286)",
+          "oklch(73% 0.010 286)",
+          "oklch(84% 0.010 286)",
+          "oklch(95% 0.010 286)"
+        ]
+      },
+      "sky-deep": {
+        "role": "secondary",
+        "displayName": "Sky Deep",
+        "canonical": "#3e8bf0",
+        "oklch": "oklch(63.9% 0.169 256)",
+        "tonalRamp": [
+          "oklch(15% 0.169 256)",
+          "oklch(27% 0.169 256)",
+          "oklch(38% 0.169 256)",
+          "oklch(50% 0.169 256)",
+          "oklch(61% 0.169 256)",
+          "oklch(73% 0.169 256)",
+          "oklch(84% 0.169 256)",
+          "oklch(95% 0.169 256)"
+        ]
+      },
+      "sky": {
+        "role": "secondary",
+        "displayName": "Sky",
+        "canonical": "#a0ccfc",
+        "oklch": "oklch(83.1% 0.082 251)",
+        "tonalRamp": [
+          "oklch(15% 0.082 251)",
+          "oklch(27% 0.082 251)",
+          "oklch(38% 0.082 251)",
+          "oklch(50% 0.082 251)",
+          "oklch(61% 0.082 251)",
+          "oklch(73% 0.082 251)",
+          "oklch(84% 0.082 251)",
+          "oklch(95% 0.082 251)"
+        ]
+      },
+      "sky-pale": {
+        "role": "secondary",
+        "displayName": "Sky Pale",
+        "canonical": "#e8f2ff",
+        "oklch": "oklch(95.7% 0.021 255)",
+        "tonalRamp": [
+          "oklch(15% 0.021 255)",
+          "oklch(27% 0.021 255)",
+          "oklch(38% 0.021 255)",
+          "oklch(50% 0.021 255)",
+          "oklch(61% 0.021 255)",
+          "oklch(73% 0.021 255)",
+          "oklch(84% 0.021 255)",
+          "oklch(95% 0.021 255)"
+        ]
+      },
+      "peach": {
+        "role": "tertiary",
+        "displayName": "Peach",
+        "canonical": "#f7d9cb",
+        "oklch": "oklch(90.6% 0.039 47)",
+        "tonalRamp": [
+          "oklch(15% 0.039 47)",
+          "oklch(27% 0.039 47)",
+          "oklch(38% 0.039 47)",
+          "oklch(50% 0.039 47)",
+          "oklch(61% 0.039 47)",
+          "oklch(73% 0.039 47)",
+          "oklch(84% 0.039 47)",
+          "oklch(95% 0.039 47)"
+        ]
+      },
+      "peach-pale": {
+        "role": "tertiary",
+        "displayName": "Peach Pale",
+        "canonical": "#fcece4",
+        "oklch": "oklch(95.4% 0.020 48)",
+        "tonalRamp": [
+          "oklch(15% 0.020 48)",
+          "oklch(27% 0.020 48)",
+          "oklch(38% 0.020 48)",
+          "oklch(50% 0.020 48)",
+          "oklch(61% 0.020 48)",
+          "oklch(73% 0.020 48)",
+          "oklch(84% 0.020 48)",
+          "oklch(95% 0.020 48)"
+        ]
+      },
+      "lilac": {
+        "role": "tertiary",
+        "displayName": "Lilac",
+        "canonical": "#dcd9fb",
+        "oklch": "oklch(89.8% 0.046 289)",
+        "tonalRamp": [
+          "oklch(15% 0.046 289)",
+          "oklch(27% 0.046 289)",
+          "oklch(38% 0.046 289)",
+          "oklch(50% 0.046 289)",
+          "oklch(61% 0.046 289)",
+          "oklch(73% 0.046 289)",
+          "oklch(84% 0.046 289)",
+          "oklch(95% 0.046 289)"
+        ]
+      },
+      "lilac-pale": {
+        "role": "tertiary",
+        "displayName": "Lilac Pale",
+        "canonical": "#eeecfd",
+        "oklch": "oklch(95.0% 0.023 291)",
+        "tonalRamp": [
+          "oklch(15% 0.023 291)",
+          "oklch(27% 0.023 291)",
+          "oklch(38% 0.023 291)",
+          "oklch(50% 0.023 291)",
+          "oklch(61% 0.023 291)",
+          "oklch(73% 0.023 291)",
+          "oklch(84% 0.023 291)",
+          "oklch(95% 0.023 291)"
+        ]
+      },
+      "butter": {
+        "role": "tertiary",
+        "displayName": "Butter",
+        "canonical": "#f6e7b4",
+        "oklch": "oklch(92.8% 0.068 94)",
+        "tonalRamp": [
+          "oklch(15% 0.068 94)",
+          "oklch(27% 0.068 94)",
+          "oklch(38% 0.068 94)",
+          "oklch(50% 0.068 94)",
+          "oklch(61% 0.068 94)",
+          "oklch(73% 0.068 94)",
+          "oklch(84% 0.068 94)",
+          "oklch(95% 0.068 94)"
+        ]
+      },
+      "butter-pale": {
+        "role": "tertiary",
+        "displayName": "Butter Pale",
+        "canonical": "#fbf3d8",
+        "oklch": "oklch(96.3% 0.036 93)",
+        "tonalRamp": [
+          "oklch(15% 0.036 93)",
+          "oklch(27% 0.036 93)",
+          "oklch(38% 0.036 93)",
+          "oklch(50% 0.036 93)",
+          "oklch(61% 0.036 93)",
+          "oklch(73% 0.036 93)",
+          "oklch(84% 0.036 93)",
+          "oklch(95% 0.036 93)"
+        ]
+      },
+      "mint": {
+        "role": "tertiary",
+        "displayName": "Mint",
+        "canonical": "#cfead9",
+        "oklch": "oklch(91.3% 0.037 158)",
+        "tonalRamp": [
+          "oklch(15% 0.037 158)",
+          "oklch(27% 0.037 158)",
+          "oklch(38% 0.037 158)",
+          "oklch(50% 0.037 158)",
+          "oklch(61% 0.037 158)",
+          "oklch(73% 0.037 158)",
+          "oklch(84% 0.037 158)",
+          "oklch(95% 0.037 158)"
+        ]
+      },
+      "mint-pale": {
+        "role": "tertiary",
+        "displayName": "Mint Pale",
+        "canonical": "#e6f5ec",
+        "oklch": "oklch(95.7% 0.020 160)",
+        "tonalRamp": [
+          "oklch(15% 0.020 160)",
+          "oklch(27% 0.020 160)",
+          "oklch(38% 0.020 160)",
+          "oklch(50% 0.020 160)",
+          "oklch(61% 0.020 160)",
+          "oklch(73% 0.020 160)",
+          "oklch(84% 0.020 160)",
+          "oklch(95% 0.020 160)"
+        ]
+      },
+      "claude": {
+        "role": "tertiary",
+        "displayName": "Claude Terracotta",
+        "canonical": "#d97757",
+        "oklch": "oklch(67.2% 0.131 39)",
+        "tonalRamp": [
+          "oklch(15% 0.131 39)",
+          "oklch(27% 0.131 39)",
+          "oklch(38% 0.131 39)",
+          "oklch(50% 0.131 39)",
+          "oklch(61% 0.131 39)",
+          "oklch(73% 0.131 39)",
+          "oklch(84% 0.131 39)",
+          "oklch(95% 0.131 39)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "#0a0a0a",
+        "oklch": "oklch(14.5% 0.000 0)",
+        "tonalRamp": [
+          "oklch(15% 0.000 0)",
+          "oklch(27% 0.000 0)",
+          "oklch(38% 0.000 0)",
+          "oklch(50% 0.000 0)",
+          "oklch(61% 0.000 0)",
+          "oklch(73% 0.000 0)",
+          "oklch(84% 0.000 0)",
+          "oklch(95% 0.000 0)"
+        ]
+      },
+      "ink-2": {
+        "role": "neutral",
+        "displayName": "Ink 2",
+        "canonical": "#53535c",
+        "oklch": "oklch(44.6% 0.015 286)",
+        "tonalRamp": [
+          "oklch(15% 0.015 286)",
+          "oklch(27% 0.015 286)",
+          "oklch(38% 0.015 286)",
+          "oklch(50% 0.015 286)",
+          "oklch(61% 0.015 286)",
+          "oklch(73% 0.015 286)",
+          "oklch(84% 0.015 286)",
+          "oklch(95% 0.015 286)"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Paper",
+        "canonical": "#ffffff",
+        "oklch": "oklch(100.0% 0.000 0)",
+        "tonalRamp": [
+          "oklch(15% 0.000 0)",
+          "oklch(27% 0.000 0)",
+          "oklch(38% 0.000 0)",
+          "oklch(50% 0.000 0)",
+          "oklch(61% 0.000 0)",
+          "oklch(73% 0.000 0)",
+          "oklch(84% 0.000 0)",
+          "oklch(95% 0.000 0)"
+        ]
+      },
+      "mist": {
+        "role": "neutral",
+        "displayName": "Mist",
+        "canonical": "#f4f4f6",
+        "oklch": "oklch(96.8% 0.003 286)",
+        "tonalRamp": [
+          "oklch(15% 0.003 286)",
+          "oklch(27% 0.003 286)",
+          "oklch(38% 0.003 286)",
+          "oklch(50% 0.003 286)",
+          "oklch(61% 0.003 286)",
+          "oklch(73% 0.003 286)",
+          "oklch(84% 0.003 286)",
+          "oklch(95% 0.003 286)"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Line",
+        "canonical": "#e6e6eb",
+        "oklch": "oklch(92.6% 0.007 286)",
+        "tonalRamp": [
+          "oklch(15% 0.007 286)",
+          "oklch(27% 0.007 286)",
+          "oklch(38% 0.007 286)",
+          "oklch(50% 0.007 286)",
+          "oklch(61% 0.007 286)",
+          "oklch(73% 0.007 286)",
+          "oklch(84% 0.007 286)",
+          "oklch(95% 0.007 286)"
+        ]
+      },
+      "ink-hover": {
+        "role": "neutral",
+        "displayName": "Ink Hover",
+        "canonical": "#2a2a30",
+        "oklch": "oklch(28.7% 0.011 286)",
+        "tonalRamp": [
+          "oklch(15% 0.011 286)",
+          "oklch(27% 0.011 286)",
+          "oklch(38% 0.011 286)",
+          "oklch(50% 0.011 286)",
+          "oklch(61% 0.011 286)",
+          "oklch(73% 0.011 286)",
+          "oklch(84% 0.011 286)",
+          "oklch(95% 0.011 286)"
+        ]
+      },
+      "paper-hover": {
+        "role": "neutral",
+        "displayName": "Paper Hover",
+        "canonical": "#e4e4ea",
+        "oklch": "oklch(92.1% 0.008 286)",
+        "tonalRamp": [
+          "oklch(15% 0.008 286)",
+          "oklch(27% 0.008 286)",
+          "oklch(38% 0.008 286)",
+          "oklch(50% 0.008 286)",
+          "oklch(61% 0.008 286)",
+          "oklch(73% 0.008 286)",
+          "oklch(84% 0.008 286)",
+          "oklch(95% 0.008 286)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "The hero headline only, capped near 20ch."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "One per section."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Card headings and install step titles."
+      },
+      "lead": {
+        "displayName": "Lead",
+        "purpose": "The paragraph under a headline; at 600 the FAQ question row."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Running text, held to roughly 30 to 38rem."
+      },
+      "small": {
+        "displayName": "Small",
+        "purpose": "Fact lines, spec tables, footer, captions."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Pill buttons; 0.875rem at the small size."
+      },
+      "label-small": {
+        "displayName": "Small Label",
+        "purpose": "Small round controls, hints and key legends."
+      },
+      "mono": {
+        "displayName": "Mono",
+        "purpose": "Commands, paths, the checksum and shortcut chips only."
+      }
+    },
+    "shadows": [
+      {
+        "name": "keycap",
+        "value": "0 0 0 1px rgb(10 10 10 / 0.07), 0 2px 0 1px rgb(10 10 10 / 0.05), 0 14px 22px -10px rgb(72 52 0 / 0.42), inset 0 -4px 0 rgb(10 10 10 / 0.06)",
+        "purpose": "Keycaps at rest. Keycaps only; not an elevation level."
+      },
+      {
+        "name": "keycap-pressed",
+        "value": "0 0 0 1px rgb(10 10 10 / 0.1), 0 1px 0 1px rgb(10 10 10 / 0.05), 0 4px 6px -4px rgb(72 52 0 / 0.4), inset 0 -1px 0 rgb(10 10 10 / 0.06)",
+        "purpose": "The same key held down, with a 4px downward shift."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out-quint",
+        "value": "cubic-bezier(0.22, 1, 0.36, 1)",
+        "purpose": "Presses and hovers: 160ms on pills and inline links, 110ms on keycaps."
+      },
+      {
+        "name": "ease-out-expo",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Things that unfold or drop: the notch bar and its menu (500ms), disclosures (420ms), the disclosure toggle (500ms)."
+      },
+      {
+        "name": "control-colour",
+        "value": "150ms",
+        "purpose": "Colour changes on small round controls and navigation links."
+      },
+      {
+        "name": "press-scale",
+        "value": "scale(0.975)",
+        "purpose": "Active state of every pill button."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "prefers-reduced-motion: reduce",
+        "purpose": "Transitions collapse to 1ms, smooth scrolling is off, and recordings hold on a still until played."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "sm",
+        "value": "40rem"
+      },
+      {
+        "name": "md",
+        "value": "48rem"
+      },
+      {
+        "name": "lg",
+        "value": "64rem"
+      },
+      {
+        "name": "xl",
+        "value": "80rem"
+      },
+      {
+        "name": "short-window",
+        "value": "max-height: 42rem"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Download Button",
+      "kind": "button",
+      "refersTo": "button-download",
+      "description": "The one filled action on light surfaces: an Ink pill led by the download icon.",
+      "html": "<a class=\"ds-btn-download\" href=\"#\"><svg viewBox=\"0 0 24 24\" width=\"1.15em\" height=\"1.15em\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 4v11\"/><path d=\"m7.5 11 4.5 4.5 4.5-4.5\"/><path d=\"M5 19.5h14\"/></svg> Download for Mac</a>",
+      "css": ".ds-btn-download { display: inline-flex; align-items: center; justify-content: center; gap: 0.6em; border: 0; border-radius: 999px; font-weight: 550; letter-spacing: -0.012em; white-space: nowrap; text-decoration: none; cursor: pointer; font-family: var(--font-inter, Inter), ui-sans-serif, system-ui, sans-serif; transition: background-color 160ms cubic-bezier(0.22, 1, 0.36, 1), color 160ms cubic-bezier(0.22, 1, 0.36, 1), transform 160ms cubic-bezier(0.22, 1, 0.36, 1); height: 3.5rem; padding: 0 1.75rem; font-size: 1.0625rem; background: var(--color-ink, #0a0a0a); color: var(--color-paper, #fff); } .ds-btn-download:hover { background: #2a2a30; } .ds-btn-download:active { transform: scale(0.975); } .ds-btn-download:focus-visible { outline: 2px solid var(--color-ink, #0a0a0a); outline-offset: 3px; }"
+    },
+    {
+      "name": "Download Button on the Notch",
+      "kind": "button",
+      "refersTo": "button-download-on-notch",
+      "description": "The same pill on Notch Black, small: Paper fill, Ink text.",
+      "html": "<div class=\"ds-on-notch\"><a class=\"ds-btn-download-paper\" href=\"#\"><svg viewBox=\"0 0 24 24\" width=\"1.15em\" height=\"1.15em\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 4v11\"/><path d=\"m7.5 11 4.5 4.5 4.5-4.5\"/><path d=\"M5 19.5h14\"/></svg> Download</a></div>",
+      "css": ".ds-on-notch { display: inline-block; padding: 0.5rem; border-radius: 0 0 1.375rem 1.375rem; background: var(--color-notch, #000); } .ds-btn-download-paper { display: inline-flex; align-items: center; justify-content: center; gap: 0.6em; border: 0; border-radius: 999px; font-weight: 550; letter-spacing: -0.012em; white-space: nowrap; text-decoration: none; cursor: pointer; font-family: var(--font-inter, Inter), ui-sans-serif, system-ui, sans-serif; transition: background-color 160ms cubic-bezier(0.22, 1, 0.36, 1), color 160ms cubic-bezier(0.22, 1, 0.36, 1), transform 160ms cubic-bezier(0.22, 1, 0.36, 1); height: 2.25rem; padding: 0 1rem; font-size: 0.875rem; background: var(--color-paper, #fff); color: var(--color-ink, #0a0a0a); } .ds-btn-download-paper:hover { background: #e4e4ea; } .ds-btn-download-paper:active { transform: scale(0.975); } .ds-btn-download-paper:focus-visible { outline: 2px solid var(--color-on-notch, #f5f5f7); outline-offset: 3px; }"
+    },
+    {
+      "name": "Film Button",
+      "kind": "button",
+      "refersTo": "button-film",
+      "description": "Secondary pill over the sky: translucent Paper that turns solid on hover, led by an Ink play circle.",
+      "html": "<div class=\"ds-sky\"><a class=\"ds-btn-film\" href=\"#\"><span class=\"ds-btn-film-dot\"><svg viewBox=\"0 0 24 24\" width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M8.2 5.3c0-.9 1-1.5 1.8-1l10 6.7c.7.5.7 1.5 0 2l-10 6.7c-.8.5-1.8-.1-1.8-1V5.3Z\"/></svg></span>Watch the film</a></div>",
+      "css": ".ds-sky { display: inline-block; padding: 1.5rem; border-radius: 2rem; background: linear-gradient(var(--color-sky, #a0ccfc), var(--color-sky-pale, #e8f2ff)); } .ds-btn-film { display: inline-flex; align-items: center; justify-content: center; gap: 0.6em; border: 0; border-radius: 999px; font-weight: 550; letter-spacing: -0.012em; white-space: nowrap; text-decoration: none; cursor: pointer; font-family: var(--font-inter, Inter), ui-sans-serif, system-ui, sans-serif; transition: background-color 160ms cubic-bezier(0.22, 1, 0.36, 1), color 160ms cubic-bezier(0.22, 1, 0.36, 1), transform 160ms cubic-bezier(0.22, 1, 0.36, 1); height: 3.5rem; padding: 0 1.5rem; font-size: 1.0625rem; background: rgb(255 255 255 / 0.65); color: var(--color-ink, #0a0a0a); } .ds-btn-film:hover { background: var(--color-paper, #fff); } .ds-btn-film:active { transform: scale(0.975); } .ds-btn-film:focus-visible { outline: 2px solid var(--color-ink, #0a0a0a); outline-offset: 3px; } .ds-btn-film-dot { display: grid; place-items: center; width: 1.5rem; height: 1.5rem; border-radius: 999px; background: var(--color-ink, #0a0a0a); color: var(--color-paper, #fff); font-size: 0.625rem; }"
+    },
+    {
+      "name": "Notch Bar",
+      "kind": "nav",
+      "refersTo": "notch-bar",
+      "description": "Section navigation as a notch hanging from the top edge, shown once the hero has scrolled away.",
+      "html": "<div class=\"ds-notchbar-edge\"><nav class=\"ds-notchbar\"><a class=\"ds-notchbar-mark\" href=\"#\">perch.</a><a class=\"ds-notchbar-link ds-notchbar-current\" href=\"#\">Features</a><a class=\"ds-notchbar-link\" href=\"#\">Privacy</a><a class=\"ds-notchbar-link\" href=\"#\">Install</a><a class=\"ds-notchbar-link\" href=\"#\">FAQ</a></nav></div>",
+      "css": ".ds-notchbar-edge { display: flex; justify-content: center; padding-bottom: 1rem; } .ds-notchbar { position: relative; background: var(--color-notch, #000); color: var(--color-on-notch, #f5f5f7); } .ds-notchbar::before, .ds-notchbar::after { content: ''; position: absolute; top: 0; width: var(--ear); height: var(--ear); pointer-events: none; } .ds-notchbar::before { right: 100%; background: radial-gradient(circle at 0 100%, transparent calc(var(--ear) - 0.5px), var(--color-notch, #000) var(--ear)); } .ds-notchbar::after { left: 100%; background: radial-gradient(circle at 100% 100%, transparent calc(var(--ear) - 0.5px), var(--color-notch, #000) var(--ear)); } .ds-notchbar { --ear: 0.625rem; display: flex; align-items: center; height: 3.25rem; padding: 0 1.25rem; border-radius: 0 0 1.375rem 1.375rem; font-family: var(--font-inter, Inter), ui-sans-serif, system-ui, sans-serif; } .ds-notchbar-mark { margin-right: 1rem; color: var(--color-on-notch, #f5f5f7); font-size: 1.1875rem; font-weight: 600; letter-spacing: -0.04em; text-decoration: none; } .ds-notchbar-link { display: inline-flex; align-items: center; height: 2.25rem; padding: 0 0.75rem; border-radius: 999px; color: var(--color-on-notch-2, #a1a1a8); font-size: 0.875rem; font-weight: 500; text-decoration: none; transition: color 150ms; } .ds-notchbar-link:hover, .ds-notchbar-current { color: var(--color-on-notch, #f5f5f7); } .ds-notchbar-link:focus-visible { outline: 2px solid var(--color-on-notch, #f5f5f7); outline-offset: 3px; }"
+    },
+    {
+      "name": "Wallpaper Card",
+      "kind": "card",
+      "refersTo": "card-wallpaper",
+      "description": "A small desktop: one pastel wallpaper, a notch hanging from the top edge (a recording in the build), text at the bottom.",
+      "html": "<article class=\"ds-card\"><div class=\"ds-card-notch\"></div><div class=\"ds-card-text\"><h3>It asks before it acts.</h3><p>When an agent wants to run a command or change a file, the request lands in the notch.</p></div></article>",
+      "css": ".ds-card { display: flex; flex-direction: column; min-height: 17rem; max-width: 26rem; overflow: hidden; border-radius: 2rem; background: linear-gradient(var(--color-peach, #f7d9cb), var(--color-peach-pale, #fcece4)); color: var(--color-ink, #0a0a0a); font-family: var(--font-inter, Inter), ui-sans-serif, system-ui, sans-serif; } .ds-card-notch { position: relative; background: var(--color-notch, #000); color: var(--color-on-notch, #f5f5f7); } .ds-card-notch::before, .ds-card-notch::after { content: ''; position: absolute; top: 0; width: var(--ear); height: var(--ear); pointer-events: none; } .ds-card-notch::before { right: 100%; background: radial-gradient(circle at 0 100%, transparent calc(var(--ear) - 0.5px), var(--color-notch, #000) var(--ear)); } .ds-card-notch::after { left: 100%; background: radial-gradient(circle at 100% 100%, transparent calc(var(--ear) - 0.5px), var(--color-notch, #000) var(--ear)); } .ds-card-notch { --ear: 0.5rem; width: 60%; height: 2rem; margin: 0 auto; border-radius: 0 0 0.875rem 0.875rem; } .ds-card-text { margin-top: auto; padding: 2.25rem; } .ds-card-text h3 { margin: 0; font-size: 1.875rem; font-weight: 600; line-height: 1.08; letter-spacing: -0.03em; } .ds-card-text p { margin: 0.75rem 0 0; font-size: 1.0625rem; line-height: 1.52; letter-spacing: -0.006em; color: rgb(10 10 10 / 0.7); }"
+    },
+    {
+      "name": "Keycap",
+      "kind": "custom",
+      "refersTo": "keycap",
+      "description": "A pressable key for the voice shortcut; the only element with shadows. Turns Notch Black when the whole shortcut is down.",
+      "html": "<div class=\"ds-keys\"><button class=\"ds-keycap\" type=\"button\">V</button></div>",
+      "css": ".ds-keys { display: inline-block; padding: 1.5rem; border-radius: 2rem; background: linear-gradient(var(--color-butter, #f6e7b4), var(--color-butter-pale, #fbf3d8)); } .ds-keycap { display: inline-grid; place-items: center; width: 5.5rem; height: 5.5rem; border: 0; border-radius: 0.875rem; background: linear-gradient(#ffffff, #f2f1ee); color: var(--color-ink, #0a0a0a); font-family: var(--font-inter, Inter), ui-sans-serif, system-ui, sans-serif; font-size: 1.875rem; font-weight: 500; line-height: 1; letter-spacing: -0.02em; cursor: pointer; box-shadow: 0 0 0 1px rgb(10 10 10 / 0.07), 0 2px 0 1px rgb(10 10 10 / 0.05), 0 14px 22px -10px rgb(72 52 0 / 0.42), inset 0 -4px 0 rgb(10 10 10 / 0.06); transition: transform 110ms cubic-bezier(0.22, 1, 0.36, 1), box-shadow 110ms cubic-bezier(0.22, 1, 0.36, 1), background 110ms linear; } .ds-keycap:active { transform: translateY(4px); box-shadow: 0 0 0 1px rgb(10 10 10 / 0.1), 0 1px 0 1px rgb(10 10 10 / 0.05), 0 4px 6px -4px rgb(72 52 0 / 0.4), inset 0 -1px 0 rgb(10 10 10 / 0.06); } .ds-keycap:focus-visible { outline: 2px solid var(--color-ink, #0a0a0a); outline-offset: 3px; }"
+    },
+    {
+      "name": "Command Line",
+      "kind": "custom",
+      "refersTo": "command-line",
+      "description": "A Terminal command on Notch Black with its copy button.",
+      "html": "<div class=\"ds-command\"><code>shasum -a 256 ~/Downloads/Perch-0.1.0.dmg</code><button class=\"ds-command-copy\" type=\"button\"><svg viewBox=\"0 0 24 24\" width=\"1.15em\" height=\"1.15em\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"8.5\" y=\"8.5\" width=\"11\" height=\"11\" rx=\"2.5\"/><path d=\"M15.5 8.5v-1a2.5 2.5 0 0 0-2.5-2.5H7A2.5 2.5 0 0 0 4.5 7.5v6A2.5 2.5 0 0 0 7 16h1.5\"/></svg> Copy</button></div>",
+      "css": ".ds-command { display: flex; align-items: center; gap: 0.75rem; max-width: 34rem; padding: 0.5rem 0.5rem 0.5rem 1.25rem; border-radius: 1.25rem; background: var(--color-notch, #000); } .ds-command code { flex: 1; min-width: 0; padding: 0.25rem 0; font-family: var(--font-jetbrains, 'JetBrains Mono'), ui-monospace, 'SF Mono', Menlo, monospace; font-size: 0.8125rem; line-height: 1.6; color: var(--color-on-notch, #f5f5f7); overflow-wrap: anywhere; } .ds-command-copy { display: inline-flex; align-items: center; gap: 0.375rem; height: 2.25rem; padding: 0 0.75rem; border: 0; border-radius: 999px; background: rgb(245 245 247 / 0.14); color: var(--color-on-notch, #f5f5f7); font-family: var(--font-inter, Inter), ui-sans-serif, system-ui, sans-serif; font-size: 0.8125rem; font-weight: 500; cursor: pointer; transition: background-color 150ms; } .ds-command-copy:hover { background: rgb(245 245 247 / 0.24); } .ds-command-copy:focus-visible { outline: 2px solid var(--color-on-notch, #f5f5f7); outline-offset: 3px; }"
+    },
+    {
+      "name": "Question Row",
+      "kind": "custom",
+      "refersTo": "disclosure-toggle",
+      "description": "A question between hairlines that unfolds in place; the plus turns 45 degrees when open.",
+      "html": "<details class=\"ds-faq\"><summary><span class=\"ds-faq-q\">Is Perch free?</span><span class=\"ds-faq-plus\"><svg viewBox=\"0 0 24 24\" width=\"1em\" height=\"1em\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" aria-hidden=\"true\"><path d=\"M12 5.5v13\"/><path d=\"M5.5 12h13\"/></svg></span></summary><p>Yes. Perch is free and open source under the MIT licence.</p></details>",
+      "css": ".ds-faq { max-width: 46rem; border-top: 1px solid var(--color-line, #e6e6eb); border-bottom: 1px solid var(--color-line, #e6e6eb); color: var(--color-ink, #0a0a0a); font-family: var(--font-inter, Inter), ui-sans-serif, system-ui, sans-serif; } .ds-faq summary { display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; padding: 1.25rem 0; border-radius: 0.5rem; list-style: none; cursor: pointer; } .ds-faq summary::-webkit-details-marker { display: none; } .ds-faq summary:focus-visible { outline: 2px solid var(--color-ink, #0a0a0a); outline-offset: 3px; } .ds-faq-q { font-size: 1.3125rem; font-weight: 600; line-height: 1.45; letter-spacing: -0.02em; } .ds-faq-plus { display: grid; place-items: center; flex-shrink: 0; width: 2.25rem; height: 2.25rem; border-radius: 999px; background: var(--color-mist, #f4f4f6); font-size: 1.125rem; transition: rotate 500ms cubic-bezier(0.16, 1, 0.3, 1), background-color 500ms cubic-bezier(0.16, 1, 0.3, 1); } .ds-faq:hover .ds-faq-plus { background: var(--color-line, #e6e6eb); } .ds-faq[open] .ds-faq-plus { rotate: 45deg; } .ds-faq p { max-width: 38rem; margin: 0; padding: 0 1.5rem 1.75rem 0; font-size: 1.0625rem; line-height: 1.52; letter-spacing: -0.006em; color: var(--color-ink-2, #53535c); }"
+    },
+    {
+      "name": "Install Step",
+      "kind": "custom",
+      "refersTo": "step-number",
+      "description": "A numbered step: Ink circle, Title, Body text with a mono file name.",
+      "html": "<div class=\"ds-step\"><span class=\"ds-step-n\">1</span><div><h3>Download the disk image</h3><p><span class=\"ds-step-path\">Perch-0.1.0.dmg</span>. Your browser saves it to Downloads.</p></div></div>",
+      "css": ".ds-step { display: grid; grid-template-columns: 2.25rem minmax(0, 1fr); column-gap: 1.5rem; color: var(--color-ink, #0a0a0a); font-family: var(--font-inter, Inter), ui-sans-serif, system-ui, sans-serif; } .ds-step-n { display: grid; place-items: center; width: 2.25rem; height: 2.25rem; border-radius: 999px; background: var(--color-ink, #0a0a0a); color: var(--color-paper, #fff); font-size: 0.9375rem; font-weight: 600; font-variant-numeric: tabular-nums; } .ds-step h3 { margin: 0; padding-top: 0.125rem; font-size: 1.875rem; font-weight: 600; line-height: 1.08; letter-spacing: -0.03em; } .ds-step p { margin: 0.625rem 0 0; font-size: 1.0625rem; line-height: 1.52; letter-spacing: -0.006em; color: var(--color-ink-2, #53535c); } .ds-step-path { font-family: var(--font-jetbrains, 'JetBrains Mono'), ui-monospace, 'SF Mono', Menlo, monospace; font-size: 0.88em; letter-spacing: 0; color: var(--color-ink, #0a0a0a); }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Desktop From the Notch Down",
+    "overview": "**Creative North Star: \"The Desktop From the Notch Down\"**\n\nThe page is a Mac desktop. The browser's top edge is the screen's top edge, a daylight sky is the wallpaper, and the real notch, recorded from the app, hangs from that edge at life size and answers the pointer. Below the first screen the sky fades into white paper, and everything that follows is either paper with ink on it, a small desktop of its own (a pastel wallpaper card with a recording hanging from its edge), or a black notch object carrying words.\n\nThe system is light, flat and quiet. One typeface, set tight and medium-heavy. One black, reserved for the notch and the things shaped like it. Colour comes from two places only: wallpapers (sky and four pastels) and the recordings themselves, which bring the agents' own terracotta and indigo with them. The page does not move by itself; the recordings do, and one switch stops all of them.\n\nIt was built against the category default of a dark hero with a glow and a floating device mock-up. Nothing here glows, and the product is never drawn: it is shown as footage with a transparent background, sitting on the wallpaper as it would on a desk.",
+    "keyCharacteristics": [
+      "A sky wallpaper that fades to white paper; daylight, not dark mode.",
+      "Pure black notch shapes that hang from an edge: flat where they attach, round where they hang, with two small outward ears.",
+      "Pastel wallpaper cards, each a two-stop vertical gradient, each holding a real recording flush to its edge.",
+      "Inter only, weight 600 for headings with tight negative tracking; mono reserved for commands, paths and key names.",
+      "Fully round pill controls in ink black or paper white; no outlines, no borders on buttons.",
+      "Flat surfaces. The only shadows on the page belong to the physical keycaps.",
+      "Hairlines, not boxes, for lists and steps."
+    ],
+    "rules": [
+      {
+        "name": "The One Black Rule",
+        "body": "Pure black (#000000) is the notch's colour and is used only for surfaces: notch shapes and cards that stand in for them. Text and pill buttons on light surfaces are Ink (#0a0a0a). If a black surface is neither a notch shape nor a container of footage or facts, it should not be black.",
+        "section": "colors"
+      },
+      {
+        "name": "The Wallpaper Rule",
+        "body": "Pastel and sky are wallpapers: they fill a whole card or band, top to bottom, fuller tone to pale. They are never used for text, borders, icons, badges or buttons.",
+        "section": "colors"
+      },
+      {
+        "name": "The Borrowed Colour Rule",
+        "body": "The agents' colours belong to the agents. They reach the page inside recordings of the app, not as page accents.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Family Rule",
+        "body": "Inter is the only text face. Hierarchy comes from size, weight (400, 500, 550, 600) and tracking, never from a second display face.",
+        "section": "typography"
+      },
+      {
+        "name": "The Mono Names Things Rule",
+        "body": "Mono is for things the visitor will type or look for on disk: a command, a path, a file name, a key. It is never a label style, a heading style or decoration.",
+        "section": "typography"
+      },
+      {
+        "name": "The Hangs, Never Floats Rule",
+        "body": "A dark object is attached to an edge: the page top, a card top, a band top, a right edge, the page bottom. It gets a flat side where it attaches and no shadow. If something seems to need a shadow to separate it, change its tone or attach it.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Keycap Exception",
+        "body": "Shadows exist only on keycaps, because a key is the one thing on the page meant to look pressable in three dimensions. The keycap shadow is not an elevation level and is not applied to cards, buttons or menus.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do attach every black shape to an edge and give it the notch's form: flat where it attaches, rounded where it hangs, with ears.",
+      "Do show the product as a recording with a transparent background on a wallpaper, flush to the edge it hangs from, with a poster still and a spoken description.",
+      "Do give each card one wallpaper, running top to bottom from the fuller tone to its pale partner.",
+      "Do set headings in Inter 600 with tracking between -0.03em and -0.04em and line-height near 1, and running text at 1.0625rem with a measure under 40rem.",
+      "Do make controls fully round, filled in Ink on light surfaces and Paper on Notch Black.",
+      "Do divide lists, steps and tables with 1px hairlines and leave the first row on paper open.",
+      "Do keep text at AA contrast: Ink 2 on paper, On-Notch Grey on black, Ink at 70 percent or more on wallpapers.",
+      "Do keep the page still. Motion is a state change (110 to 160ms for presses and hovers, 420 to 500ms on cubic-bezier(0.16, 1, 0.3, 1) for things that unfold or drop) or it is footage, and footage obeys the pause switch and Reduce Motion."
+    ],
+    "donts": [
+      "Don't use pure black for text or for a surface that is not a notch shape or a card standing in for one.",
+      "Don't put a shadow or a border on a card, a panel, a button or the notch bar. Shadows belong to keycaps only.",
+      "Don't draw the app's interface. No device mock-ups, no illustrated notch contents, no glow behind a dark hero.",
+      "Don't use a pastel or the sky as a text, icon, border or button colour, or mix two pastels in one card.",
+      "Don't use the agents' terracotta or indigo as page accents.",
+      "Don't add a second typeface, or use mono for labels and headings.",
+      "Don't give buttons outlines or square corners, and don't uppercase or letter-space labels.",
+      "Don't animate layout on scroll or reveal sections as they enter; nothing on the page moves unless it is footage or a response to the visitor."
+    ]
+  }
+}
