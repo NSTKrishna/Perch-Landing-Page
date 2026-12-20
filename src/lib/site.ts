@@ -28,4 +28,8 @@ export const download = {
 
 export const fileName = download.href.split("/").pop() ?? "Perch.dmg";
 
+/** Installs from Terminal. A file fetched by curl is not held back by macOS on first launch. */
+export const installCommand =
+  "curl -fsSL https://raw.githubusercontent.com/NSTKrishna/perch./main/scripts/install.sh | sh";
+
 export const quarantineCommand = `xattr -dr com.apple.quarantine ${download.installedPath}`;

@@ -1,5 +1,5 @@
 import { downloadFacts } from "@/lib/download-facts";
-import { download, fileName, quarantineCommand } from "@/lib/site";
+import { download, fileName, installCommand, quarantineCommand, site } from "@/lib/site";
 import { CopyButton } from "./copy-button";
 import { DownloadButton } from "./download-button";
 
@@ -69,13 +69,31 @@ export function Install() {
             </p>
           </Step>
 
-          <Step number={3} title="Open it, and tell macOS it’s fine">
+          <Step number={3} title="Meet the bouncer">
             <p>
-              The first time, macOS will say it can’t check Perch for malicious software.
-              Open System Settings, go to Privacy &amp; Security, scroll down to Security and
-              choose Open Anyway. It asks once.
+              The first time you open Perch, macOS steps in front of the door and announces
+              that it can’t check Perch for malicious software. Very dramatic. The real story
+              is duller: Apple charges $99 a year for the stamp that keeps that message away,
+              and Perch is made by a student who spent it on being a student.
             </p>
-            <p className="mt-4">Or clear the flag in Terminal instead:</p>
+            <p className="mt-4">
+              So you get a handshake instead of a stamp.{" "}
+              <a className="link text-ink" href={site.repo}>
+                Every line of Perch is public
+              </a>
+              , it makes no network requests, and it never asks for Accessibility permission.
+              Nothing to hide, and nowhere to send it anyway.
+            </p>
+            <p className="mt-4">
+              To get past the bouncer, open System Settings, go to Privacy &amp; Security,
+              scroll down to Security and choose Open Anyway. It asks once, then never brings
+              it up again. Like a good friend.
+            </p>
+            <p className="mt-6">
+              Rather skip the bouncer altogether? Install from Terminal and macOS never asks:
+            </p>
+            <Command text={installCommand} what="the install command" />
+            <p className="mt-6">Already dragged it in? This clears the flag:</p>
             <Command text={quarantineCommand} what="the command" />
           </Step>
 
