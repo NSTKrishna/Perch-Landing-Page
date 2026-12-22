@@ -279,6 +279,31 @@
   }
 }
 
+/* ---- The running lines of a call -------------------------------------------
+   Two rows of large type, one each way. Each row is written twice and moves by half its
+   width (see marquee.tsx). */
+
+.marquee-type {
+  font-size: clamp(2.5rem, 1.2rem + 5vw, 5.75rem);
+  font-weight: 600;
+  line-height: 1.12;
+  letter-spacing: -0.04em;
+}
+
+.marquee {
+  animation: marquee var(--marquee-time) linear infinite var(--marquee-direction);
+}
+
+.marquee[data-marquee="paused"] {
+  animation-play-state: paused;
+}
+
+@keyframes marquee {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
 /* ---- Buttons ------------------------------------------------------------- */
 
 @utility button {
@@ -414,5 +439,11 @@
     transition-duration: 1ms !important;
     animation-duration: 1ms !important;
     animation-iteration-count: 1 !important;
+  }
+
+  /* Unless the visitor presses play. */
+  .marquee[data-marquee="asked"] {
+    animation-duration: var(--marquee-time) !important;
+    animation-iteration-count: infinite !important;
   }
 }

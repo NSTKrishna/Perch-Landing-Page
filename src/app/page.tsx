@@ -1,3 +1,4 @@
+import { Calls } from "@/components/calls";
 import { Closing } from "@/components/closing";
 import { Faq } from "@/components/faq";
 import { Features } from "@/components/features";
@@ -34,6 +35,7 @@ export default function Page() {
       <main id="main">
         <Hero />
         <FilmSection />
+        <Calls />
         <Features />
         <Sessions />
         <Privacy />

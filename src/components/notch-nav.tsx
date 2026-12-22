@@ -13,6 +13,7 @@ import { Wordmark } from "./wordmark";
 // recordings, the source, the download.
 
 const LINKS = [
+  { id: "calls", label: "Calls" },
   { id: "features", label: "Features" },
   { id: "privacy", label: "Privacy" },
   { id: "install", label: "Install" },

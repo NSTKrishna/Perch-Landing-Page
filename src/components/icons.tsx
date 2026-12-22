@@ -121,6 +121,27 @@ export function CloseIcon(props: IconProps) {
   );
 }
 
+export function PhoneIcon(props: IconProps) {
+  return (
+    <Stroke {...props}>
+      <path d="M5.6 4h2.9c.5 0 .9.3 1.1.8l1.2 3.2c.2.5 0 1-.3 1.3L8.9 10.7a13 13 0 0 0 4.4 4.4l1.4-1.6c.3-.4.8-.5 1.3-.3l3.2 1.2c.5.2.8.6.8 1.1v2.9A1.6 1.6 0 0 1 18.3 20C10.4 19.6 4.4 13.6 4 5.7A1.6 1.6 0 0 1 5.6 4Z" />
+    </Stroke>
+  );
+}
+
+/** Someone speaking: the bars the app shows while a call listens. */
+export function VoiceIcon(props: IconProps) {
+  return (
+    <Stroke {...props}>
+      <path d="M4 10.5v3" />
+      <path d="M8 7.5v9" />
+      <path d="M12 4.5v15" />
+      <path d="M16 7.5v9" />
+      <path d="M20 10.5v3" />
+    </Stroke>
+  );
+}
+
 export function GitHubIcon(props: IconProps) {
   return (
     <svg
