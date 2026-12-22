@@ -5,19 +5,19 @@ export const site = {
   name: "Perch",
   tagline: "Your notch has been waiting.",
   description:
-    "Perch puts Claude Code and Codex in your MacBook's notch. Chat, approve what they do and follow every session on your Mac, without leaving the app you're in.",
-  repo: "https://github.com/NSTKrishna/NOTCHY",
-  issues: "https://github.com/NSTKrishna/NOTCHY/issues",
-  license: "https://github.com/NSTKrishna/NOTCHY/blob/main/LICENSE",
+    "Perch puts Claude Code and Codex in your MacBook's notch. Chat, call, approve what they do and follow every session on your Mac, without leaving the app you're in.",
+  repo: "https://github.com/NSTKrishna/perch.",
+  issues: "https://github.com/NSTKrishna/perch./issues",
+  license: "https://github.com/NSTKrishna/perch./blob/main/LICENSE",
 } as const;
 
 export const download = {
-  version: "0.1.0",
+  version: "0.2.0",
   /**
    * A path under public/ (the size and checksum are then read from the file at build
    * time), or a full URL once the DMG lives somewhere else, such as a GitHub release.
    */
-  href: "/downloads/Perch-0.1.0.dmg",
+  href: "/downloads/Perch-0.2.0.dmg",
   /** Used only when `href` is a full URL, where the file cannot be read at build time. */
   remote: { bytes: 0, sha256: "" },
   minimumSystem: "macOS 26",
