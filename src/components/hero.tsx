@@ -4,12 +4,13 @@ import { Facts } from "./facts";
 import { HeroNotch } from "./hero-notch";
 import { GitHubIcon } from "./icons";
 import { RecordingsToggle } from "./recordings";
+import { Snow } from "./snow";
 import { WatchFilmLink } from "./watch-film-link";
 import { Wordmark } from "./wordmark";
 
 /**
  * The first screen: a Mac desktop seen from the notch down. The sky is the wallpaper,
- * the row at the top is the menu bar, and the notch between its two ends is the real
+ * snowing; the row at the top is the menu bar, and the notch between its two ends is the real
  * thing, recorded.
  */
 export function Hero() {
@@ -26,6 +27,8 @@ export function Hero() {
         draggable={false}
         className="absolute inset-0 -z-10 size-full select-none object-cover object-[50%_0%]"
       />
+      {/* Thinner behind the words, so they stay easy to read. */}
+      <Snow className="absolute inset-0 -z-10 mask-[radial-gradient(ellipse_27rem_13rem_at_50%_58%,rgb(0_0_0/0.3)_65%,#000)]" />
       <div
         aria-hidden="true"
         className="absolute inset-x-0 bottom-0 -z-10 h-2/5 bg-linear-to-b from-paper/0 to-paper"
@@ -61,8 +64,8 @@ export function Hero() {
         />
         <h1 className="type-display mt-4 max-w-[20ch]">{site.tagline}</h1>
         <p className="type-lead mt-5 max-w-[39rem] text-ink/75">
-          Perch puts Claude Code and Codex in your MacBook&rsquo;s notch. Chat, approve what
-          they do and follow every session, without leaving the app you&rsquo;re in.
+          Perch puts Claude Code and Codex in your MacBook&rsquo;s notch. Chat, call, approve
+          what they do and follow every session, without leaving the app you&rsquo;re in.
         </p>
         <div className="mt-8 flex flex-col items-center gap-3 sm:flex-row">
           <DownloadButton />

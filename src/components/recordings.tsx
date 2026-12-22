@@ -4,7 +4,8 @@ import { useSyncExternalStore } from "react";
 import { cn } from "@/lib/cn";
 import { PauseIcon, PlayIcon } from "./icons";
 
-// Every recording on the page answers to one switch, so a visitor who wants the page to
+// Everything on the page that moves by itself, the recordings, the snow and the running
+// lines of a call, answers to one switch, so a visitor who wants the page to
 // hold still only has to say so once. Until they do, the switch follows the system's
 // reduced-motion setting.
 
@@ -39,7 +40,7 @@ export function setRecordingsPaused(paused: boolean) {
   for (const notify of listeners) notify();
 }
 
-/** True while the recordings should hold still. */
+/** True while the page should hold still. */
 export function useRecordingsPaused() {
   const reduced = useReducedMotion();
   const chosen = useSyncExternalStore(
@@ -53,7 +54,7 @@ export function useRecordingsPaused() {
 /** The switch itself. It appears in the hero's corner and again in the notch-shaped bar. */
 export function RecordingsToggle({ className }: { className?: string }) {
   const paused = useRecordingsPaused();
-  const label = paused ? "Play the recordings" : "Pause the recordings";
+  const label = paused ? "Play the motion" : "Pause the motion";
   return (
     <button
       type="button"
