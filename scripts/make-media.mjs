@@ -24,6 +24,8 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const app = path.resolve(process.env.PERCH_APP ?? path.join(root, "..", "NOTCHY"));
 const film = path.join(app, "videos", "perch-launch");
 const rec = path.join(film, "assets", "recordings");
+// The calls were recorded for a later film.
+const callRec = path.join(app, "videos", "perch-calls", "assets", "recordings");
 const out = path.join(root, "public", "media");
 const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "perch-media-"));
 
@@ -34,6 +36,11 @@ function ffmpeg(args) {
   execFileSync("ffmpeg", ["-hide_banner", "-loglevel", "error", "-y", ...args], {
     stdio: ["ignore", "inherit", "inherit"],
   });
+}
+
+/** Where a recording is: the ones named call-* have a folder of their own. */
+function recording(name) {
+  return path.join(name.startsWith("call-") ? callRec : rec, `${name}.webm`);
 }
 
 const TAGS = [
@@ -72,7 +79,7 @@ function segment(id, crop, part) {
     `[m][p]vstack=inputs=2${tail.length ? "," + tail.join(",") : ""}[v]`,
   ].join(";");
   ffmpeg([
-    "-c:v", "libvpx-vp9", "-i", path.join(rec, `${part.src}.webm`),
+    "-c:v", "libvpx-vp9", "-i", recording(part.src),
     "-filter_complex", graph, "-map", "[v]",
     "-c:v", "libx264", "-qp", "0", "-preset", "ultrafast", "-pix_fmt", "yuv420p",
     ...TAGS, file,
@@ -120,7 +127,7 @@ function still(name, crop, src, at) {
   const png = path.join(tmp, `${name}.png`);
   const n = f(at);
   ffmpeg([
-    "-c:v", "libvpx-vp9", "-i", path.join(rec, `${src}.webm`),
+    "-c:v", "libvpx-vp9", "-i", recording(src),
     "-vf",
     `fps=${FPS},trim=start_frame=${n}:end_frame=${n + 1},crop=${w}:${h}:${x}:${y},` +
       `scale=in_color_matrix=bt709:in_range=limited,format=rgba`,
@@ -193,6 +200,19 @@ const assets = {
       { src: "notch-attach", from: 0, to: 0.9, holdStart: 0.5, fade: 0.35 },
     ]);
     still("attach", crop, "notch-attach", 0.9);
+  },
+
+  // A call, from the question on: asked aloud, answered, done; then how it began.
+  call() {
+    const crop = NOTCH(1120);
+    clip("call", crop, [
+      { src: "call-question", from: 4.6, to: 7.0 },
+      { src: "call-answer", from: 0.3, to: 4.7, fade: 0.15 },
+      { src: "call-reply", from: 0.2, to: 3.5, holdEnd: 0.8, fade: 0.25 },
+      { src: "call-start", from: 0.7, to: 7.0, fade: 0.4 },
+      { src: "call-question", from: 2.8, to: 4.6, fade: 0.2 },
+    ]);
+    still("call", crop, "call-question", 4.6);
   },
 
   // The closed notch: a session starts elsewhere, works, finishes.
