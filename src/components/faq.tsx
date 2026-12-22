@@ -22,6 +22,28 @@ const questions: Array<{ question: string; answer: React.ReactNode }> = [
     ),
   },
   {
+    question: "How does a call work?",
+    answer: (
+      <>
+        Press the phone button in the notch and talk. When you stop, your words are sent.
+        Your agent speaks up while it works, reads its questions aloud, and you answer out
+        loud. You start the call and end it; Perch never rings you. Everything said is also
+        there on screen, as an ordinary chat.
+      </>
+    ),
+  },
+  {
+    question: "Whose voice is it?",
+    answer: (
+      <>
+        The best one macOS has installed for your language, so nothing you hear is made in
+        the cloud. For a more natural voice, run{" "}
+        <code className="path">scripts/get-voice.sh</code> from the source: it downloads
+        one that then runs on your Mac.
+      </>
+    ),
+  },
+  {
     question: "Do I need an API key or an account?",
     answer: (
       <>

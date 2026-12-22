@@ -34,7 +34,7 @@ export function Privacy() {
             </Point>
             <Point title="No Accessibility permission">
               It follows your pointer without asking to control your Mac. The microphone is
-              asked for only if you use voice, and macOS does the recognising, on the Mac
+              asked for only if you use voice or start a call, and macOS does the recognising, on the Mac
               itself wherever it supports your language.
             </Point>
             <Point title="The agents’ rules stay theirs">
