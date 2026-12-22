@@ -54,6 +54,9 @@ Capabilities (all in the app today):
 - Several conversations at once; the side dock lists them under "Working now".
 - Side dock: agent switcher, model and effort, Chats, Folders, New chat, Settings.
 - Voice: ⌃⌥V in any app; speech is recognised on the Mac.
+- Calls: the phone button starts a spoken conversation. The user starts it, Perch never rings.
+  The agent's questions are read out and answered aloud; approvals are announced but only
+  given by hand; talking over it interrupts it.
 - Attach by dropping files on the notch, +, or ⌘V.
 - Each agent appears as its own pet, read at run time from software already installed.
   Perch bundles no artwork.
@@ -63,14 +66,14 @@ Capabilities (all in the app today):
 Constraints:
 
 - Requires macOS 26 or later. The current build is Apple silicon only (arm64).
-- Version 0.1.0. Ad-hoc signed, not notarised: first launch needs Open Anyway in
+- Version 0.2.0. Ad-hoc signed, not notarised: first launch needs Open Anyway in
   System Settings › Privacy & Security, or the quarantine flag removed.
 - Chat works with Claude Code and Codex. Other agents are detected but not supported.
 - Approvals cover sessions Perch starts, not sessions started elsewhere.
-- Free, MIT licensed, source at github.com/NSTKrishna/NOTCHY.
+- Free, MIT licensed, source at github.com/NSTKrishna/perch. (the full stop is part of the name).
 
-Undecided: a custom domain; where the DMG is hosted long term (bundled with the site for now;
-no GitHub release exists yet).
+The DMG is bundled with the site and is the same file as the GitHub release's `Perch.dmg`,
+which the Terminal install fetches.
 
 ## Brand Commitments
 
@@ -90,9 +93,9 @@ no GitHub release exists yet).
 
 - Launch film: `NOTCHY/videos/perch-launch/renders/` (60 s, 30 s, vertical, thumbnail).
 - 19 recordings of the app with transparent backgrounds, plus stills, in
-  `NOTCHY/videos/perch-launch/assets/`. Every agent run in them is real, on sample projects.
+  `NOTCHY/videos/perch-launch/assets/`, and five of calls in `NOTCHY/videos/perch-calls/assets/`. Every agent run in them is real, on sample projects.
 - App icon: `NOTCHY/Resources/Perch.png`.
-- The installer: `Perch-0.1.0.dmg`.
+- The installer: `Perch-0.2.0.dmg`.
 
 Not on hand, and not to be invented: testimonials, user or download counts, press, awards,
 benchmarks, pricing tiers.

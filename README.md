@@ -2,7 +2,7 @@
 
 Your notch has been waiting.
 
-The download page for [Perch](https://github.com/NSTKrishna/NOTCHY), the app that puts Claude
+The download page for [Perch](https://github.com/NSTKrishna/perch.), the app that puts Claude
 Code and Codex in the MacBook notch. One page: what Perch does, shown in recordings of the
 app itself, and the installer.
 
@@ -54,14 +54,15 @@ To host the DMG somewhere else (a GitHub release, say), set `href` to the full U
 `remote.bytes` and `remote.sha256`, since a remote file cannot be read at build time:
 
 ```sh
-stat -f %z Perch-0.2.0.dmg
-shasum -a 256 Perch-0.2.0.dmg
+stat -f %z Perch-<version>.dmg
+shasum -a 256 Perch-<version>.dmg
 ```
 
 ## The recordings
 
 Every moving picture on the page is a recording of Perch with a transparent background, cut
-from the launch film's assets in the app repository (`videos/perch-launch`). They are made
+from the launch film's assets in the app repository (`videos/perch-launch`), except the call,
+which comes from `videos/perch-calls`. They are made
 by one script:
 
 ```sh
@@ -95,9 +96,10 @@ narration track by machine, so read them through once against the film.
 | `src/app/page.tsx` | The page: the sections in order |
 | `src/app/layout.tsx` | Fonts, title, description, link-preview tags |
 | `src/app/globals.css` | Colours, type sizes, the notch shape, buttons, keys |
-| `src/components/hero.tsx`, `hero-notch.tsx` | The first screen and its recorded notch, which answers the pointer |
+| `src/components/hero.tsx`, `hero-notch.tsx`, `snow.tsx` | The first screen: its recorded notch, which answers the pointer, and the snow over the sky |
 | `src/components/notch-nav.tsx` | The notch-shaped bar that drops in after the hero |
-| `src/components/recordings.tsx` | The one pause switch every recording obeys |
+| `src/components/recordings.tsx` | The one pause switch that everything moving by itself obeys |
+| `src/components/calls.tsx`, `marquee.tsx` | Calls: the recording, and what is said on both sides in two running lines |
 | `src/components/features.tsx` | The six cards |
 | `src/components/sessions.tsx`, `privacy.tsx`, `install.tsx`, `faq.tsx`, `closing.tsx`, `footer.tsx` | The rest of the page, top to bottom |
 | `src/lib/site.ts` | Name, links, version, download |
@@ -106,4 +108,4 @@ narration track by machine, so read them through once against the film.
 | `scripts/` | What makes the recordings, the sky and the link-preview picture |
 
 Every claim on the page comes from the app's README. When the app changes, the copy to check
-is in `features.tsx`, `privacy.tsx`, `install.tsx` and `faq.tsx`.
+is in `calls.tsx`, `features.tsx`, `privacy.tsx`, `install.tsx` and `faq.tsx`.

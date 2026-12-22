@@ -186,7 +186,7 @@ components:
 
 The page is a Mac desktop. The browser's top edge is the screen's top edge, a daylight sky is the wallpaper, and the real notch, recorded from the app, hangs from that edge at life size and answers the pointer. Below the first screen the sky fades into white paper, and everything that follows is either paper with ink on it, a small desktop of its own (a pastel wallpaper card with a recording hanging from its edge), or a black notch object carrying words.
 
-The system is light, flat and quiet. One typeface, set tight and medium-heavy. One black, reserved for the notch and the things shaped like it. Colour comes from two places only: wallpapers (sky and four pastels) and the recordings themselves, which bring the agents' own terracotta and indigo with them. The page does not move by itself; the recordings do, and one switch stops all of them.
+The system is light, flat and quiet. One typeface, set tight and medium-heavy. One black, reserved for the notch and the things shaped like it. Colour comes from two places only: wallpapers (sky and four pastels) and the recordings themselves, which bring the agents' own terracotta and indigo with them. Three things move by themselves: the recordings, the snow over the hero's sky and the running lines of a call. One switch stops all of them.
 
 It was built against the category default of a dark hero with a glow and a floating device mock-up. Nothing here glows, and the product is never drawn: it is shown as footage with a transparent background, sitting on the wallpaper as it would on a desk.
 
@@ -325,6 +325,12 @@ Icon-only circles (2.25 to 2.5rem) and the copy button (2.25rem tall pill, 0.812
 ### Recordings
 The signature component. Footage of the app with a transparent background, placed directly on a wallpaper so the notch appears to hang from that surface's edge. Each has a poster still and a spoken description. All of them answer to one pause switch, which follows the system's reduced-motion setting until the visitor chooses. The hero's recording opens when the pointer reaches it, or a moment after load, and a short hint beneath it ("Hover the notch", "Tap the notch" on touch) fades in while it rests.
 
+### Snow
+White flakes over the hero's sky, behind the notch and the words: six-armed crystals drawn as strokes, and soft dots further away. The page opens on a flurry that falls once, then a light snow carries on. It melts into the paper at the hero's foot because white on white cannot be seen. With reduced motion it hangs still.
+
+### Running lines
+Two full-bleed rows of large type (600, clamp(2.5rem, 1.2rem + 5vw, 5.75rem), -0.04em) in the calls band, one each way: what you say in Ink, led by a phone, and what Perch says back in Ink at 55 percent, led by voice bars. Every line in the second row is one the app really says. They belong to that band only.
+
 ### Keycaps
 Square keys with a white-to-warm-grey face, the legend bottom left and the symbol top right, or a single large letter. They can be pressed with a pointer or the real keyboard, travelling 4px in 110ms. When the whole shortcut is down, all the keys turn Notch Black. In running text a shortcut is a small mono chip instead: the current text colour at 9 percent as its fill, 0.4em corners, symbols drawn as strokes.
 
@@ -350,7 +356,7 @@ Underlined in the current colour at 35 percent, becoming full on hover; underlin
 - **Do** make controls fully round, filled in Ink on light surfaces and Paper on Notch Black.
 - **Do** divide lists, steps and tables with 1px hairlines and leave the first row on paper open.
 - **Do** keep text at AA contrast: Ink 2 on paper, On-Notch Grey on black, Ink at 70 percent or more on wallpapers.
-- **Do** keep the page still. Motion is a state change (110 to 160ms for presses and hovers, 420 to 500ms on cubic-bezier(0.16, 1, 0.3, 1) for things that unfold or drop) or it is footage, and footage obeys the pause switch and Reduce Motion.
+- **Do** keep the page still. Motion is a state change (110 to 160ms for presses and hovers, 420 to 500ms on cubic-bezier(0.16, 1, 0.3, 1) for things that unfold or drop), or it is footage, the hero's snow or the calls band's running lines, and those obey the pause switch and Reduce Motion.
 
 ### Don't:
 - **Don't** use pure black for text or for a surface that is not a notch shape or a card standing in for one.
@@ -360,4 +366,4 @@ Underlined in the current colour at 35 percent, becoming full on hover; underlin
 - **Don't** use the agents' terracotta or indigo as page accents.
 - **Don't** add a second typeface, or use mono for labels and headings.
 - **Don't** give buttons outlines or square corners, and don't uppercase or letter-space labels.
-- **Don't** animate layout on scroll or reveal sections as they enter; nothing on the page moves unless it is footage or a response to the visitor.
+- **Don't** animate layout on scroll or reveal sections as they enter; nothing on the page moves unless it is footage, the snow, the running lines or a response to the visitor.
