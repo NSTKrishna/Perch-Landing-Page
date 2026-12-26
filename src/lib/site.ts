@@ -12,12 +12,12 @@ export const site = {
 } as const;
 
 export const download = {
-  version: "0.2.0",
+  version: "0.3.0",
   /**
    * A path under public/ (the size and checksum are then read from the file at build
    * time), or a full URL once the DMG lives somewhere else, such as a GitHub release.
    */
-  href: "/downloads/Perch-0.2.0.dmg",
+  href: "/downloads/Perch-0.3.0.dmg",
   /** Used only when `href` is a full URL, where the file cannot be read at build time. */
   remote: { bytes: 0, sha256: "" },
   minimumSystem: "macOS 26",

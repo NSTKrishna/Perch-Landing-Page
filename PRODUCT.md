@@ -39,8 +39,8 @@ leaving the current app. The site succeeds when a visitor downloads the app and 
 ## Operating Context
 
 A MacBook with a notch, an agent CLI installed, several windows open. The notch opens on hover
-and closes when the pointer leaves. A side dock on the right screen edge holds everything that
-is not the chat. A menu bar icon holds settings.
+and closes when the pointer leaves. A side dock on the left or right screen edge holds everything
+that is not the chat. A menu bar icon holds settings.
 
 ## Capabilities and Constraints
 
@@ -52,7 +52,9 @@ Capabilities (all in the app today):
   in 5 minutes means deny. Auto-approve is an opt-in switch, off by default.
 - Sessions started in other apps show up live; "Continue Here" moves one into the notch.
 - Several conversations at once; the side dock lists them under "Working now".
-- Side dock: agent switcher, model and effort, Chats, Folders, New chat, Settings.
+- Side dock, on the left or right edge (a button in it, or Settings, moves it): agent switcher,
+  model and effort, Chats by day, Folders that unfold to their chats, search, New chat, Settings.
+  Sessions other tools ran in temporary folders are folded away at the end of Chats.
 - Voice: ⌃⌥V in any app; speech is recognised on the Mac.
 - Calls: the phone button starts a spoken conversation. The user starts it, Perch never rings.
   The agent's questions are read out and answered aloud; approvals are announced but only
@@ -66,7 +68,7 @@ Capabilities (all in the app today):
 Constraints:
 
 - Requires macOS 26 or later. The current build is Apple silicon only (arm64).
-- Version 0.2.0. Ad-hoc signed, not notarised: first launch needs Open Anyway in
+- Version 0.3.0. Ad-hoc signed, not notarised: first launch needs Open Anyway in
   System Settings › Privacy & Security, or the quarantine flag removed.
 - Chat works with Claude Code and Codex. Other agents are detected but not supported.
 - Approvals cover sessions Perch starts, not sessions started elsewhere.
@@ -95,7 +97,7 @@ which the Terminal install fetches.
 - 19 recordings of the app with transparent backgrounds, plus stills, in
   `NOTCHY/videos/perch-launch/assets/`, and five of calls in `NOTCHY/videos/perch-calls/assets/`. Every agent run in them is real, on sample projects.
 - App icon: `NOTCHY/Resources/Perch.png`.
-- The installer: `Perch-0.2.0.dmg`.
+- The installer: `Perch-0.3.0.dmg`.
 
 Not on hand, and not to be invented: testimonials, user or download counts, press, awards,
 benchmarks, pricing tiers.
