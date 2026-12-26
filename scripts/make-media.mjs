@@ -227,15 +227,13 @@ const assets = {
     still("done", STATUS, "notch-done", 2.0);
   },
 
-  // The side dock: sessions working now, then the agent picker switching to Codex.
+  // The side dock: chats by day, a folder's own chats, a search; then away and out again.
   dock() {
     clip("dock", DOCK, [
-      { src: "dock-multi-a", from: 0.9, to: 1.85 },
-      { src: "dock-multi-d", from: 0, to: 0.9, fade: 0.12 },
-      { src: "dock-switch", from: 0, to: 2.78, holdEnd: 0.6, fade: 0.3 },
-      { src: "dock-multi-a", from: 0, to: 0.9, holdStart: 0.7, fade: 0.5 },
+      { src: "dock-lists", from: 2.0, to: 14.4 },
+      { src: "dock-lists", from: 0.3, to: 2.0, fade: 0.4 },
     ]);
-    still("dock", DOCK, "dock-multi-a", 0.9);
+    still("dock", DOCK, "dock-lists", 2.0);
   },
 
   // The launch film, re-encoded for the web. It only loads when someone presses play.

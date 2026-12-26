@@ -60,9 +60,9 @@ export function Features() {
           <div className="p-7 sm:p-9">
             <h3 className="type-title">Every session, in one place.</h3>
             <p className="type-body mt-3 text-ink/70">
-              A dock on the right edge of your screen holds everything that isn’t the chat:
-              the agent, its model, your chats and your folders. Whatever is working comes
-              first.
+              A dock on the left or right edge of your screen, whichever suits you, holds
+              everything that isn’t the chat. What’s working comes first, then your chats by
+              day. Each folder opens to its own, and search finds the rest.
             </p>
           </div>
           <div className="mt-auto max-md:h-[26rem] max-md:overflow-hidden md:pb-9">
@@ -71,7 +71,7 @@ export function Features() {
               poster="/media/dock.webp"
               width={360}
               height={680}
-              label="The side dock, open on the screen's right edge. It lists two sessions working now and four earlier chats; the agent is switched from Claude Code to Codex, and the dock folds back into its tab."
+              label="The side dock, open on the screen's right edge. A session working now is on top, with earlier chats under Today, Yesterday and Previous 7 days. Folders shows one folder open with its two chats, a search for “rate” finds two chats, and the dock folds back into its tab."
               className="ml-auto w-[min(22.5rem,100%-1.25rem)]"
             />
           </div>
