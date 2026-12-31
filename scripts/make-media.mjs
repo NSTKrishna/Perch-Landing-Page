@@ -141,7 +141,8 @@ function still(name, crop, src, at) {
 // Crops are [width, height, x, y] in recording pixels (the recordings are @2x).
 // Notch recordings are 1536 wide; the open notch spans 114..1421, so 1344 from x=96
 // keeps it centred. Dock recordings are 792 x 1440 with the dock on the right edge.
-const NOTCH = (height) => [1344, height, 96, 0];
+// The skydive was recorded at that width already.
+const NOTCH = (height, x = 96) => [1344, height, x, 0];
 const STATUS = [864, 80, 336, 0];
 const DOCK = [720, 1360, 72, 40];
 
@@ -225,6 +226,16 @@ const assets = {
     still("status", STATUS, "notch-outside", 1.0);
     // The same notch once the work is finished, for the page's closing panel.
     still("done", STATUS, "notch-done", 2.0);
+  },
+
+  // Two pets, one after the other. Starts with the first in the air, and the news on its tag.
+  skydive() {
+    const crop = NOTCH(704, 0);
+    clip("skydive", crop, [
+      { src: "skydive", from: 3.0, to: 16.7 },
+      { src: "skydive", from: 0, to: 3.0, fade: 0.3 },
+    ]);
+    still("skydive", crop, "skydive", 3.0);
   },
 
   // The side dock: chats by day, a folder's own chats, a search; then away and out again.
