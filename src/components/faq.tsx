@@ -109,6 +109,15 @@ const questions: Array<{ question: string; answer: React.ReactNode }> = [
     ),
   },
   {
+    question: "Can I keep the pet from jumping out?",
+    answer: (
+      <>
+        Yes. Turn off Skydive in the settings, under More. If your Mac is set to reduce
+        motion, the pet doesn’t jump: it fades in under the notch, and fades out again.
+      </>
+    ),
+  },
+  {
     question: "Where are the settings, and how do I quit?",
     answer: (
       <>

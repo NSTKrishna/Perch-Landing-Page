@@ -106,6 +106,36 @@ export function Features() {
           </div>
         </Card>
 
+        <Card className="isolate col-span-12 lg:min-h-[26rem]">
+          <img
+            src="/media/sky-1440.webp"
+            alt=""
+            width={1440}
+            height={810}
+            loading="lazy"
+            decoding="async"
+            draggable={false}
+            className="absolute inset-x-0 top-0 -z-10 h-[135%] w-full select-none object-cover object-top"
+          />
+          {/* Life size at every width: the clip is empty at its sides, so a phone cuts nothing off. */}
+          <AlphaVideo
+            src="/media/skydive.mp4"
+            poster="/media/skydive.webp"
+            width={672}
+            height={352}
+            label="Claude’s pet hangs from a green and white parachute under the notch, with a tag that says Done in 2m 14s. It lands and goes. Then Codex’s pet jumps out of the notch and parachutes down with Done in 5m 12s."
+            className="left-1/2 w-[42rem] shrink-0 -translate-x-1/2 lg:left-auto lg:-mr-2 lg:self-end lg:translate-x-0"
+          />
+          <div className="p-7 sm:p-9 lg:absolute lg:bottom-0 lg:left-0 lg:max-w-[30rem]">
+            <h3 className="type-title">Good news comes by parachute.</h3>
+            <p className="type-body mt-3 max-w-[32rem] text-ink/75">
+              When an agent finishes something that took half a minute or more, its pet jumps
+              out of the notch to tell you. Click it to open the chat, or let it leave by
+              itself. During a call or a full-screen video, it stays in.
+            </p>
+          </div>
+        </Card>
+
         <Card className="col-span-12 bg-linear-to-b from-sky to-sky-pale lg:col-span-5">
           <AlphaVideo
             src="/media/status.mp4"

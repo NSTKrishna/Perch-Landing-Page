@@ -265,7 +265,7 @@ Sections are separated by generous top padding that steps with the viewport: 6re
 Three compositions repeat:
 - **Centred stack**: headline and lead centred in a 44 to 46rem column (features, FAQ, privacy, closing).
 - **Split**: two columns, 5fr and 7fr, with a 3.5rem gap, text on the left and proof or steps on the right; it collapses to one column below 64rem. The install text column is sticky beside its steps on wide screens.
-- **Card grid**: twelve columns with a 1rem gap (1.25rem from 40rem). Cards span 12 on phones, 6 from 48rem, and 8/4, 4/4/4 and 5/7 from 64rem, with one tall card spanning two rows. Card sizes vary on purpose; no row repeats the one above it.
+- **Card grid**: twelve columns with a 1rem gap (1.25rem from 40rem). Cards span 12 on phones, 6 from 48rem, and 8/4, 4/4/4, 12 and 5/7 from 64rem, with one tall card spanning two rows. Card sizes vary on purpose; no row repeats the one above it.
 
 Cards pad their text 1.75rem (2.25rem from 40rem). Footage in a card takes no padding on the edge it hangs from: a notch recording touches the card's top edge, the dock recording its right edge.
 

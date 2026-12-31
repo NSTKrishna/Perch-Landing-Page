@@ -100,7 +100,7 @@ narration track by machine, so read them through once against the film.
 | `src/components/notch-nav.tsx` | The notch-shaped bar that drops in after the hero |
 | `src/components/recordings.tsx` | The one pause switch that everything moving by itself obeys |
 | `src/components/calls.tsx`, `marquee.tsx` | Calls: the recording, and what is said on both sides in two running lines |
-| `src/components/features.tsx` | The six cards |
+| `src/components/features.tsx` | The seven cards |
 | `src/components/sessions.tsx`, `privacy.tsx`, `install.tsx`, `faq.tsx`, `closing.tsx`, `footer.tsx` | The rest of the page, top to bottom |
 | `src/lib/site.ts` | Name, links, version, download |
 | `public/media/` | Recordings, stills, the film, the sky |
