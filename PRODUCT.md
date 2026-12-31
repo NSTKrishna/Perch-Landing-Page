@@ -55,6 +55,9 @@ Capabilities (all in the app today):
 - Side dock, on the left or right edge (a button in it, or Settings, moves it): agent switcher,
   model and effort, Chats by day, Folders that unfold to their chats, search, New chat, Settings.
   Sessions other tools ran in temporary folders are folded away at the end of Chats.
+- Skydive: when a task of 30 seconds or more is done with the notch closed, the agent's pet
+  parachutes out with "Done in 2m 14s". A click opens the chat. It stays in during calls and
+  full-screen video, only fades in with reduced motion, and can be turned off in Settings › More.
 - Voice: ⌃⌥V in any app; speech is recognised on the Mac.
 - Calls: the phone button starts a spoken conversation. The user starts it, Perch never rings.
   The agent's questions are read out and answered aloud; approvals are announced but only
@@ -68,7 +71,7 @@ Capabilities (all in the app today):
 Constraints:
 
 - Requires macOS 26 or later. The current build is Apple silicon only (arm64).
-- Version 0.3.0. Ad-hoc signed, not notarised: first launch needs Open Anyway in
+- Version 0.4.0. Ad-hoc signed, not notarised: first launch needs Open Anyway in
   System Settings › Privacy & Security, or the quarantine flag removed.
 - Chat works with Claude Code and Codex. Other agents are detected but not supported.
 - Approvals cover sessions Perch starts, not sessions started elsewhere.
@@ -94,10 +97,11 @@ which the Terminal install fetches.
 ## Evidence on Hand
 
 - Launch film: `NOTCHY/videos/perch-launch/renders/` (60 s, 30 s, vertical, thumbnail).
-- 19 recordings of the app with transparent backgrounds, plus stills, in
-  `NOTCHY/videos/perch-launch/assets/`, and five of calls in `NOTCHY/videos/perch-calls/assets/`. Every agent run in them is real, on sample projects.
+- 21 recordings of the app with transparent backgrounds, plus stills, in
+  `NOTCHY/videos/perch-launch/assets/`, and five of calls in `NOTCHY/videos/perch-calls/assets/`. Every agent run in them is real, on sample projects, except `skydive`, whose jumps are
+  samples: no task ran.
 - App icon: `NOTCHY/Resources/Perch.png`.
-- The installer: `Perch-0.3.0.dmg`.
+- The installer: `Perch-0.4.0.dmg`.
 
 Not on hand, and not to be invented: testimonials, user or download counts, press, awards,
 benchmarks, pricing tiers.
